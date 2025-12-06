@@ -1,0 +1,20 @@
+{
+  "name": "c9-metadata-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "@types                  crypto-js               es-errors               get-intrinsic           math-intrinsics         uuid asynckit                csvjson                 es-object-atoms         get-proto               mime-db axios                   debug                   es-set-tostringtag      gopd                    mime-types axios-debug-log         delayed-stream          follow-redirects        has-symbols             moment call-bind-apply-helpers dunder-proto            form-data               has-tostringtag         ms combined-stream         es-define-property      function-bind           hasown                  proxy-from-env",
+  "license": "ISC",
+  "author": "",
+  "main": "c9CallDataMetadataV9.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.2",
+    "moment": "^2.30.1",
+    "url": "^0.11.4",
+    "uuid": "^13.0.0"
+  }
+}
